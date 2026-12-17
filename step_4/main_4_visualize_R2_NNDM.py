@@ -118,7 +118,6 @@ for tgt in targets:
     exact_dates = sorted(df_t["date_dt"].unique())
     ax.set_xticks(exact_dates)
     tick_labels = [d.strftime("%-d %b") for d in exact_dates]
-    tick_labels = ["2 Jun" if l == "3 Jun" else l for l in tick_labels]
     ax.set_xticklabels(tick_labels, rotation=45, ha="right")
     ax.grid(alpha=0.25, linewidth=0.6)
     ax.legend(frameon=False)
@@ -126,7 +125,7 @@ for tgt in targets:
 
     fig_path = os.path.join(
         RESULTS_ROOT, "figures",
-        f"Figure4_NNDM_R2_timeseries_{tgt}_{METRIC}_{DATE_MIN}_20250602.png"
+        f"Figure3_NNDM_R2_timeseries_{tgt}_{METRIC}_{DATE_MIN}_20250603.png"
     )
     fig.savefig(fig_path, dpi=300, bbox_inches="tight")
     fig.savefig(fig_path.replace(".png", ".tiff"), dpi=300, bbox_inches="tight", format="tiff")
