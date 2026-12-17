@@ -69,8 +69,7 @@ result$y_25832 <- result$y_25832 - min(result$y_25832)
 # 4. Facet label: "30 Apr", "06 May", etc.
 # ------------------------------------------------------------
 result <- result %>%
-  mutate(date_label = format(as.Date(Date), "%d %b"),
-         date_label = ifelse(date_label == "03 Jun", "02 Jun", date_label))
+  mutate(date_label = format(as.Date(Date), "%d %b"))
 
 # Order facets chronologically
 date_order <- result %>%

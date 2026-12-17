@@ -22,7 +22,7 @@ DATE_TAGS <- c(
 DATE_LABELS <- c(
   "20250414"="(a) 14 April","20250424"="(b) 24 April","20250430"="(c) 30 April",
   "20250506"="(d) 06 May",  "20250513"="(e) 13 May",  "20250520"="(f) 20 May",
-  "20250526"="(g) 26 May",  "20250603"="(h) 02 June"
+  "20250526"="(g) 26 May",  "20250603"="(h) 03 June"
 )
 METHOD_ORDER <- c("Observed","OK","TabICL","TabICL-KpR","TabICL-RK")
 
